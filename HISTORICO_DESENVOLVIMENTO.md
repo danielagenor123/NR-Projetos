@@ -39,7 +39,7 @@ Atividades realizadas:
 
 Objetivo: permitir o gerenciamento dos projetos e contemplar as diferentes áreas de atuação da empresa.
 
-## etapa 4 — Painel
+## etapa 4 — Dashboard
 
 foram desenvolvidos e configurados os painéis principais para os diferentes tipos de usuários do sistema.
 
