@@ -45,7 +45,7 @@ middleware - autenticação e permissões
 services - regras de negócio
 router - rotas (web.php)
 views - telas
-database - banco.sql e seed.php
+database - banco.sql, seed.php e seed.sql
 public - index.php
 
  ```
@@ -54,35 +54,52 @@ public - index.php
 
 Pré-requisitos: PHP 8.1 ou superior (com as extensões `pdo_mysql` e `mbstring`) e MySQL.
 
+## instalação
+
+Pré-requisitos: PHP 8.1 ou superior (com as extensões `pdo_mysql` e `mbstring`) e MySQL.
+
 1. Clone o repositório e entre na pasta:
-   ```
+
+   ```bash
    git clone https://github.com/danielagenor123/NR-projetos.git
    cd NR-projetos
    ```
-2. Copie config/database.exemplo.php para config/database.php e ajuste usuário e senha do MySQL, se necessário.
-   
 
-3. Crie o banco de dados
-   ```
+2. Copie `config/database.exemplo.php` para `config/database.php` e ajuste usuário e senha do MySQL, se necessário.
+
+3. Crie o banco de dados:
+
    Execute um dos comandos abaixo no terminal, a partir da pasta raiz do projeto:
-   ```
-   Opção 1:
-   ```
+
+   **Opção 1:**
+
+   ```bash
    mysql -u root -p < database/banco.sql
    ```
-   Opção 2 (alternativa):
-   ```
+
+   **Opção 2 (alternativa):**
+
+   ```bash
    mysql -u root -p -e "source database/banco.sql"
    ```
-4. Crie os usuários de teste:
-   ```
+4. Crie os quatro usuários padrão de teste:
+
+   ```bash
    php database/seed.php
    ```
-5. Suba o servidor:
+5. Importe os dados complementares de demonstração (13 usuários adicionais, 4 projetos e seus relacionamentos):
+
+   ```bash
+   mysql -u root -p nr_projetos < database/seed.sql
    ```
+6. Suba o servidor:
+
+   ```bash
    php -S localhost:8000 -t public
    ```
-6. Acesse http://localhost:8000
+7. Acesse:
+
+   `http://localhost:8000`
 
 ## forma de entrar
 
