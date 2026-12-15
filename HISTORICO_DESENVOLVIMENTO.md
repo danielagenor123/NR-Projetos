@@ -26,4 +26,15 @@ Atividades realizadas:
 - Criação dos Controllers para processar as requisições.
 - Desenvolvimento das Views para apresentação das páginas.
 
-**Objetivo:** estruturar o funcionamento interno do sistema e controlar o acesso dos diferentes tipos de usuários.
+Objetivo: estruturar o funcionamento interno do sistema e controlar o acesso dos diferentes tipos de usuários.
+
+## etapa 3 — Gestão de Projetos
+
+foi desenvolvido o gerenciamento dos projetos e ampliada a lista de áreas de atuação do sistema.
+
+Atividades realizadas:
+- Implementação do CRUD de projetos.
+- Inclusão da área de Indústria Pesada.
+- Inclusão da área de Fertilizantes.
+
+Objetivo: permitir o gerenciamento dos projetos e contemplar as diferentes áreas de atuação da empresa.
