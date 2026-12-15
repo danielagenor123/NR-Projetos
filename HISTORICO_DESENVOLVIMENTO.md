@@ -38,3 +38,15 @@ Atividades realizadas:
 - Inclusão da área de Fertilizantes.
 
 Objetivo: permitir o gerenciamento dos projetos e contemplar as diferentes áreas de atuação da empresa.
+
+## etapa 4 — Painel
+
+foram desenvolvidos e configurados os painéis principais para os diferentes tipos de usuários do sistema.
+
+Atividades realizadas:
+- Configuração do dashboard do administrador.
+- Configuração do dashboard do funcionário.
+- Configuração do dashboard do cliente.
+- Configuração do dashboard do patrocinador.
+
+Objetivo: organizar a apresentação das informações de acordo com o tipo de usuário que acessa o sistema.
