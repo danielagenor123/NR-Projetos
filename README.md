@@ -17,7 +17,7 @@ Um site com um único objetivo: Organização. Todos os projetos ficam centraliz
 - Acesso restrito a clientes e empresa, com login.
 - Dashboard para administrador e funcionário: total de projetos e quantidade em andamento, concluídos e atrasados.
 - Dashboard para cliente: seus projetos, status e datas de início e fim.
-- Participantes por projeto: o administrador conecta funcionários e patrocinadores a cada projeto que foi atribuido à ele.
+- Participantes por projeto: o administrador conecta funcionários e patrocinadores a cada projeto que foi atribuido a ele.
 - Gestão de usuários pelo administrador: registrar, alterar e excluir funcionários, clientes e patrocinadores.
 
 ### tipos de usuário
@@ -32,7 +32,7 @@ OBS: O status "atrasado" não é guardado no banco: é calculado quando `data_fi
 
 ## tecnologias
 
-PHP (padrão MVC), JavaScript e MySQL.
+PHP (padrão MVC), HTML, CSS, JavaScript e MySQL.
 
 ## estrutura
 
@@ -59,7 +59,7 @@ Pré-requisitos: PHP 8.1 ou superior (com as extensões `pdo_mysql` e `mbstring`
    git clone https://github.com/danielagenor123/NR-projetos.git
    cd NR-projetos
    ```
-2. Se o seu MySQL tiver usuário ou senha diferentes de `root` sem senha, ajuste em `config/database.php`.
+2. Copie config/database.exemplo.php para config/database.php e ajuste usuário e senha do MySQL, se necessário.
    
 
 3. Crie o banco de dados
@@ -92,6 +92,8 @@ Pré-requisitos: PHP 8.1 ou superior (com as extensões `pdo_mysql` e `mbstring`
 | Funcionário | funcionario@nr.com | func123 |
 | Cliente | cliente@nr.com | cliente123 |
 | Patrocinador | patrocinador@nr.com | patro123 |
+
+Observação: as credenciais acima são destinadas apenas a testes.
 
 ## segurança
 
