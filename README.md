@@ -130,3 +130,22 @@ se não der certo, tente:`$env:Path += ";C:\xampp\php"`
 
 ### Gerenciamento de usuários
 ![Gerenciamento de usuários](assets/imagens/usuarios.png)
+
+## histórico de desenvolvimento
+
+Abaixo estão alguns registros das etapas de desenvolvimento do projeto.
+
+### Etapa 1 — Fundação
+![Etapa 1](assets/desenvolvimento/etapa1.png)
+
+### Etapa 2
+![Etapa 2](assets/desenvolvimento/etapa2.png)
+
+### Etapa 3
+![Etapa 3](assets/desenvolvimento/etapa3.png)
+
+### Etapa 4
+![Etapa 4](assets/desenvolvimento/etapa4.png)
+
+### Etapa 5
+![Etapa 5](assets/desenvolvimento/etapa5.png)
