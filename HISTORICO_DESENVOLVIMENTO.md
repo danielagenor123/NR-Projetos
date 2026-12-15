@@ -4,7 +4,7 @@ Este documento apresenta as etapas seguidas durante o desenvolvimento do sistema
 
 ## etapa 1 — Fundação do Projeto
 
-nesta etapa, foi preparada a base do sistema para garantir que os componentes principais funcionassem corretamente.
+foi preparada a base do sistema para garantir que os componentes principais funcionassem corretamente.
 
 atividades realizadas:
 - Criação da estrutura inicial de pastas.
@@ -13,3 +13,17 @@ atividades realizadas:
 - Criação de uma rota de teste para verificar o funcionamento da aplicação.
 
 Objetivo: preparar e validar a estrutura inicial do projeto.
+
+## etapa 2 — Login e Arquitetura MVC
+
+foi implementado o sistema de autenticação e organizada a arquitetura MVC da aplicação.
+
+Atividades realizadas:
+- Configuração do arquivo de conexão com o banco de dados.
+- Implementação do sistema de login.
+- Criação dos Models para acesso e manipulação dos dados.
+- Implementação dos Middlewares para controle de acesso e permissões.
+- Criação dos Controllers para processar as requisições.
+- Desenvolvimento das Views para apresentação das páginas.
+
+**Objetivo:** estruturar o funcionamento interno do sistema e controlar o acesso dos diferentes tipos de usuários.
