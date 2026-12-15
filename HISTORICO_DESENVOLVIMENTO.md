@@ -50,3 +50,15 @@ Atividades realizadas:
 - Configuração do dashboard do patrocinador.
 
 Objetivo: organizar a apresentação das informações de acordo com o tipo de usuário que acessa o sistema.
+
+## etapa 5 — CSS e Interface
+
+foi desenvolvida a identidade visual do sistema, melhorando a aparência e a organização das páginas.
+
+Atividades realizadas:
+- Desenvolvimento dos estilos CSS.
+- Definição das cores e fontes da aplicação.
+- Ajustes visuais nos dashboards.
+- Melhorias na organização e apresentação dos elementos da interface.
+
+Objetivo: proporcionar uma interface mais profissional, organizada e consistente para os usuários.
